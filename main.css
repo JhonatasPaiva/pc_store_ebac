@@ -1,0 +1,270 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: "Ubuntu", sans-serif;
+    background-color: #022B3A;
+}
+
+.container {
+    max-width: 1024px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+header {
+    background-color: #1F7A8C;
+    padding: 8px;
+    margin-bottom: 32px;
+}
+
+header .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #1F7A8C;
+}
+
+header h1 {
+    background-color: #1F7A8C;
+    color: #FFFFFF;
+}
+
+header ul {
+    display: flex;
+    background-color: #1F7A8C;
+}
+
+header li {
+    list-style: none;
+    margin-left: 16px;
+    background-color: #1F7A8C;
+    font-weight: bolder;
+    cursor: pointer;
+}
+
+header a {
+    text-decoration: none;
+    background-color: #1F7A8C;
+    color: #FFFFFF;
+}
+
+.sobre img {
+    border-radius: 5px;
+    width: 305px;
+    height: auto;
+}
+
+.sobre h2 {
+    color: #FFFFFF;
+    border-bottom: 2px solid #1F7A8C;
+    margin-left: 32px;
+    margin-bottom: 32px;
+}
+
+.sobre p {
+    color: #FFFFFF;
+    margin-left: 32px;
+}
+
+.conteudo {
+    display: grid;
+    grid-template-columns: 30% 70%;
+}
+
+.produtos h2 {
+    color: #FFFFFF;
+    border-bottom: 2px solid #1F7A8C;
+    margin-top: 64px;
+    margin-bottom: 32px;
+}
+
+.produtos img {
+    border-radius: 5px;
+    width: 240px;
+    height: auto;
+    margin-bottom: 8px;
+}
+
+.produtos article {
+    color: #FFFFFF;
+    margin-bottom: 32px;
+}
+
+.produtos button {
+    margin-top: 8px;
+    width: 240px;
+    height: 24px;
+    background-color: #1F7A8C;
+    border: solid 1px #16cdf1; 
+    border-radius: 5px;
+    color: #FFFFFF;
+    cursor: pointer;
+}
+
+.produtos button:hover {
+    background-color: #16cdf1;
+    scale: 1.1;
+    transition: .5s;
+}
+
+.conteudo-2 {
+    display: grid;
+    grid-template-columns: repeat(4, 24.75%);
+    column-gap: 0.5%;
+    row-gap: 5%;
+}
+
+footer {
+    margin-top: 64px;
+    background-color: #021820;
+    color: #FFFFFF;
+    height: 130px;
+}
+
+footer h2 {
+    background-color: #021820;
+    margin-top: 8px;
+    margin-bottom: 8px;
+    color: #1F7A8C;
+}
+
+footer a {
+    text-decoration: none;
+    color: #FFFFFF;
+    background-color: #021820;
+}
+
+footer ul {
+    background-color: #021820;
+    margin-bottom: 8px;
+}
+
+footer li {
+    background-color: #021820;
+    list-style: none;
+    margin-bottom: 8px;
+}
+
+.redes-sociais {
+    display: flex;
+    margin-left: 19px;
+}
+
+footer img {
+    width: 32px;
+    background-color: #021820;
+    margin-right: 12px;
+    text-align: center;
+}
+
+.conteudo-3 {
+    display: grid;
+    grid-template-columns: repeat(3, 30%);
+    column-gap: 10%;
+    background-color: #021820;
+}
+
+@media screen and (max-width: 640px) {
+    .conteudo {
+        display: block;
+        text-align: center;
+    }
+
+    .container {
+        max-width: 100%;
+    }
+
+    header .container {
+        flex-direction: column;
+    }
+    
+    .sobre img {
+        margin-bottom: 32px;
+    }
+
+    .sobre h2 {
+        margin-left: 0px;
+    }
+
+    .sobre p {
+        margin-left: 16px;
+        margin-right: 16px;
+        text-align: center;
+    }
+
+    .conteudo-2 {
+        display: block;
+        text-align: center;
+    }
+
+    .produtos h2 {
+        text-align: center;
+    }
+
+    .produtos article {
+        margin-bottom: 32px;
+    }
+    
+    .conteudo-3 {
+        display: block;
+        text-align: center;
+    }
+
+    .conteudo-3 ul {
+        margin-bottom: 32px;
+    }
+    
+    .conteudo-3 .redes-sociais {
+        justify-content: center;
+    }
+}
+
+@media screen and (min-width: 641px) and (max-width: 1023px) {
+    .container {
+        max-width: 90%;
+        text-align: center;
+    }
+
+    .conteudo {
+        display: block;
+    }
+
+    .sobre img {
+        width: 600px;
+        height: auto;
+        margin-bottom: 32px;
+    }
+
+    .sobre h2 {
+        margin-left: 0px;
+    }
+
+    .conteudo-2 {
+        display: grid;
+        grid-template-columns: repeat(2, 49%);
+        row-gap: 2%;
+    }
+
+    .produtos h2 {
+        margin-top: 32px;
+    }
+
+    .conteudo-3 {
+        display: grid;
+        grid-template-columns: repeat(3, 32%);
+        column-gap: 1%;
+        margin-top: 100px;
+    }
+
+    .conteudo-3 .redes-sociais {
+        justify-content: center;
+    }
+
+}
+
+
+
+
+
+
